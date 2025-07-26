@@ -26,7 +26,7 @@ export const RoomList = () => {
             <Link
               key={room.id}
               className="flex items-center justify-between p-2.5 rounded-lg border hover:bg-accent/50"
-              to={`/rooms/${room.id}`}
+              to={`/room/${room.id}`}
             >
               <div className="flex-1 flex flex-col gap-2">
                 <h3 className="font-medium">{room.name}</h3>
