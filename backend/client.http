@@ -37,9 +37,9 @@ GET {{baseUrl}}/rooms/{{roomId}}/questions
 
 # Create question
 # @name createQuestion
-POST {{baseUrl}}/rooms/{{roomId}}/questions
+POST {{baseUrl}}/rooms/eb6e80f5-0bfe-4073-a3c8-67955f35f319/questions
 Content-Type: application/json
 
 {
-  "question": "Qual o valor de X?"
+  "question": "O que é React?"
 }
